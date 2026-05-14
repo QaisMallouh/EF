@@ -8,7 +8,7 @@ namespace EF3
         static void Main(string[] args)
         {
             ApplicationDbContext app = new ApplicationDbContext();
-            app.Users.Update(new User() { Id = 3, Name = "Qais" });
+            app.Users.Remove(new User() { Id = 4 });
 
 
 
