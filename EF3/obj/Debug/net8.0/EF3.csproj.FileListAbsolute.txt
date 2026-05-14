@@ -129,3 +129,4 @@ D:\ASP\EF3\EF3\obj\Debug\net8.0\refint\EF3.dll
 D:\ASP\EF3\EF3\obj\Debug\net8.0\EF3.pdb
 D:\ASP\EF3\EF3\obj\Debug\net8.0\EF3.genruntimeconfig.cache
 D:\ASP\EF3\EF3\obj\Debug\net8.0\ref\EF3.dll
+D:\ASP\EF3\EF3\obj\Debug\net8.0\EF3.sourcelink.json
